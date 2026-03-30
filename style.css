@@ -1,0 +1,383 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+section{
+    background-color: oklch(90.67% 0.0001 271.152);
+}
+
+nav{
+    /* background-color: blue; */
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    font-size: 2rem;
+    margin-left: 3rem;
+}
+
+.navlinks{
+    display: flex;
+    list-style: none;
+}
+
+.navlinks a{
+    text-decoration: none;
+    margin: 1rem;
+    color: grey;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.navlinks a::after{
+    content: "";
+    bottom: -5px;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    position: absolute;
+    transition:all ease-in 0.3s;
+    background-color: skyblue;
+    transform: scaleX(0);
+    transform-origin: center;
+
+}
+
+.navlinks a:hover::after{
+    width: 100%;
+    transform: scaleX(1);
+}
+
+.user{
+     font-size: 1rem;
+    margin-right: 3rem;
+    border: 1px solid blue;
+    border-radius: 7px;
+    padding: 1rem 1rem;
+    background-color:skyblue ;
+}
+
+.hero-section{ 
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 3rem;
+}
+
+.heading{
+    width: 50%;
+}
+
+.heading h1{
+        font-size: 5rem;
+        color: rgb(96, 95, 95);
+}
+
+.heading h1 span{
+    display: block;
+}
+
+.heading h2{
+    font-size: 5rem;
+    color: rgb(0, 72, 206);
+    margin-bottom: 1rem;
+}
+
+.hero-section p {
+    font-size: 1.5rem;
+    color: rgb(96, 95, 95);
+}
+
+img{
+    height: 30rem;
+    margin-right: 7rem; 
+    display: flex;
+    justify-content: flex-end;
+    /* width: 50%; */
+    width: 30rem;
+    padding-top: 2rem;
+}
+
+.small-icon{
+    color: white;
+    padding-right: 0.5rem;
+}
+
+.btn{
+    display: flex;
+    font-size: 1rem;
+    border: 1px solid rgb(91, 249, 249);
+    padding: 1rem 1rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    border-radius: 9px;
+    background:  #4dabf7;
+    list-style: none;
+
+}
+
+.btn a{
+    position: relative;
+    color: white;
+    text-decoration: none;
+}
+
+.achievement{
+    background-color: #4dabf7;
+    padding: 4rem 4rem;
+}
+
+.container{
+    display: flex;
+    gap: 12rem;
+}
+
+.container h2{
+    padding-left: 2rem;
+    font-size: 2.5rem;
+}
+
+.stat{
+    padding-left: 2rem;
+}
+
+.stat h3{
+    font-size: 2rem;
+}
+
+.stat span{
+    font-size: 1rem;
+}
+
+.services{
+    display: flex;
+}
+
+.cont {
+  display: flex;
+  gap: 3rem;
+  padding: 40px;
+  width: 100%;
+}
+
+.left, .right {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.left{
+    flex: 2;
+}
+
+.left h2{
+    font-size: 2rem;
+    padding-bottom: 0.6rem;
+}
+
+.left hr{
+    color: grey;
+    margin-top: 0.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.items{
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sign{
+    color: #4dabf7;
+}
+
+.items button{
+     white-space: nowrap;
+}
+
+.right h2{
+    text-align: center;
+    margin-bottom: 0.6rem;
+
+}
+
+.right table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #81bef0;
+}
+
+.right h4{
+    margin-top: 1.5rem;
+}
+
+.booking h2{
+    margin-top: 2rem;
+}
+
+.booking input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+}
+
+.booking [placeholder="Full Name"] {
+    display: flex;
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.booking button{
+    margin-top: 2rem;
+    display: block;
+    padding: 1rem 2rem;
+    width: 100%;
+    border-radius: 1.5rem;
+    background-color: #3110d6;
+    color: white;
+}
+
+.sbtn{
+    background-color: #ccc;
+}
+
+
+.features{
+    background-color: white;
+    margin-top: 3rem;
+    margin-bottom: 5rem;
+}
+
+.feature-container{
+    padding-left: 4rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.feature-container ion-icon{
+    font-size: 4rem;
+    margin-left: 7.9rem;
+}
+
+.feature-container h3{
+    margin-top: 0.3rem;
+    font-size: 1.8rem;
+    /* text-align: center; */
+    margin-left: 4rem;
+    margin-bottom: 0.3rem;
+}
+
+.feature-container p{
+    font-size: 1rem;
+    margin-right: 2.5rem;
+    text-align: center;
+}
+
+.subscribe{
+    background-color: #4dabf7;
+    padding: 3rem;
+}
+
+.subscribe h2{
+    color: white;
+    font-size: 2.5rem;
+    padding-left: 4rem;
+    padding-right: 5rem;
+}
+
+.sub-container{
+    display: flex;  
+}
+
+.sub-content{
+   padding-left: 5rem;
+}
+
+ .sub-content [placeholder="Full name"] {
+   width: 16rem;
+ }
+
+ .sub-content  [placeholder="Email"]{
+   width: 16rem;
+
+ }
+
+ .sub-content input{
+    padding: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+    margin-bottom: 1rem;    
+    gap: 1rem;  
+ }
+
+ .sub-content button{
+    width: 32.5rem;
+    padding: 8px;
+    background-color: #fff;
+    color: #4dabf7;
+    font-size: 0.8rem;  
+
+ }
+
+ footer{
+    background-color: #ccc;
+    padding-bottom: 4rem;
+ }
+
+ .footerall{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 4rem;
+ }
+
+ .footer-1 h3{
+    font-size: 1.5rem;
+    padding-bottom: 0.4rem;
+    color: rgb(57, 54, 54);
+ }
+
+ .footer-1 h4{
+      font-size: 2.5rem;
+    padding-bottom: 1rem;
+    color: rgb(57, 54, 54);
+ }
+
+ .footer-1 p{
+    font-size: 1.1rem;
+    color: rgb(78, 78, 78);
+ }
+
+ .footer-1 li{
+    list-style: none;
+    
+ }
+
+ .footer-1 a{
+    text-decoration: none;
+     color: rgb(78, 78, 78);
+ }
+
+.social-icons ion-icon{
+    padding-top: 0.5rem;
+    font-size: 1.7rem;
+
+}
+
+#remove{
+    background-color: rgb(255, 112, 112);
+    margin: 1rem;
+    padding: 0.3rem;
+
+}
+
+#message{
+    margin:2rem ;
+    font-size: 1rem;
+    color: #4dabf7;
+}
